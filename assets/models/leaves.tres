@@ -1,0 +1,23 @@
+[gd_resource type="VisualShader" format=3 uid="uid://bxpwscdh5sp6i"]
+
+[ext_resource type="Texture2D" uid="uid://hrnlyswxaea2" path="res://assets/models/textures/Tree_Branches_1_Opacity.png" id="1_v1yu3"]
+[ext_resource type="Texture2D" uid="uid://bfxwnyx60kset" path="res://assets/models/textures/Tree_Branches_1_Diffuse.png" id="2_88vjx"]
+[ext_resource type="Texture2D" uid="uid://drbqa7rt1ox63" path="res://assets/models/textures/Tree_Branches_Normal.png" id="3_xulgf"]
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_yopnp"]
+texture = ExtResource("1_v1yu3")
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_332h6"]
+texture = ExtResource("2_88vjx")
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_8tadb"]
+texture = ExtResource("3_xulgf")
+
+[resource]
+nodes/fragment/3/node = SubResource("VisualShaderNodeTexture_yopnp")
+nodes/fragment/3/position = Vector2(-333.35577, 615.5511)
+nodes/fragment/4/node = SubResource("VisualShaderNodeTexture_332h6")
+nodes/fragment/4/position = Vector2(-340, 300)
+nodes/fragment/5/node = SubResource("VisualShaderNodeTexture_8tadb")
+nodes/fragment/5/position = Vector2(-340, 920)
+nodes/fragment/connections = PackedInt32Array(3, 0, 0, 1, 4, 0, 0, 0, 5, 0, 0, 8)

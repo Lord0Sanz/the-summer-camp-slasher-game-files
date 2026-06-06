@@ -1,0 +1,17 @@
+[gd_resource type="VisualShader" format=3 uid="uid://cygp4evj5xynr"]
+
+[ext_resource type="Texture2D" uid="uid://cqf10slxjtlnc" path="res://assets/models/textures/Background_Tree_Atlas_Diffuse.png" id="1_1tol3"]
+[ext_resource type="Texture2D" uid="uid://dow8ttka1hgj5" path="res://assets/models/textures/Background_Tree_Atlas_Opacity.png" id="2_pw2ls"]
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_bwc78"]
+texture = ExtResource("1_1tol3")
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_n0fny"]
+texture = ExtResource("2_pw2ls")
+
+[resource]
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_bwc78")
+nodes/fragment/2/position = Vector2(-20, 160)
+nodes/fragment/3/node = SubResource("VisualShaderNodeTexture_n0fny")
+nodes/fragment/3/position = Vector2(-280, 480)
+nodes/fragment/connections = PackedInt32Array(2, 0, 0, 0, 3, 0, 0, 1)
